@@ -5,12 +5,21 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import NotFound from "@/pages/not-found";
 import Home from "@/pages/Home";
 
+import {
+  AboutPage,
+  PrivacyPolicyPage,
+  TermsOfUsePage,
+} from "@/pages/InfoPages";
+
 const queryClient = new QueryClient();
 
 function Router() {
   return (
     <Switch>
       <Route path="/" component={Home} />
+      <Route path="/about" component={AboutPage} />
+      <Route path="/privacy" component={PrivacyPolicyPage} />
+      <Route path="/terms" component={TermsOfUsePage} />
       <Route component={NotFound} />
     </Switch>
   );
