@@ -240,3 +240,11 @@ Panic Mode is a React and TypeScript-based exam revision planner that I develope
 
 - **Live application:** https://mrinmoycontent.github.io/panic-mode-app/
 - **Source code:** https://github.com/mrinmoycontent/panic-mode-app
+## Ownership & Licensing
+
+The original Panic Mode source code and project materials are proprietary.
+No permission is granted to copy, modify, redistribute, or resell these
+materials without written permission from the rights holder.
+
+Third-party libraries and components remain subject to their respective
+licences and terms.
