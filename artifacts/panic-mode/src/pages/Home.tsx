@@ -1,4 +1,5 @@
 import { useState, useEffect, useMemo, useCallback } from "react";
+import { Link } from "wouter";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import * as z from "zod";
@@ -1388,6 +1389,21 @@ export default function Home() {
             />
           </TabsContent>
         </Tabs>
+
+        {/* Privacy and Terms links */}
+        <footer className="mt-8 border-t border-border py-5">
+          <nav
+            aria-label="Legal information"
+            className="flex justify-center gap-6 text-xs text-muted-foreground"
+          >
+            <Link href="/privacy" className="hover:text-foreground">
+              Privacy Policy
+            </Link>
+            <Link href="/terms" className="hover:text-foreground">
+              Terms of Use
+            </Link>
+          </nav>
+        </footer>
       </div>
     </div>
   );
